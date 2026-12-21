@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1850587533924876288",
+    "conversation_id": "2123724202956255393",
+    "created_at": "2026-11-20T10:30:25.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T11:30:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123725647088664905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061242157453983744",
+          "start": 0,
+          "username": "YingZaisamadesu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123725647088664905",
+    "in_reply_to_user_id": "2061242157453983744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123724932236595253",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YingZaisamadesu 咪咪咪🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1850587533924876288",
+        "conversation_id": "2123724202956255393",
+        "created_at": "2026-11-20T10:30:25.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:30:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123725647088664905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061242157453983744",
+              "start": 0,
+              "username": "YingZaisamadesu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123725647088664905",
+        "in_reply_to_user_id": "2061242157453983744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123724932236595253",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YingZaisamadesu 咪咪咪🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061242157453983744",
+        "conversation_id": "2123724202956255393",
+        "created_at": "2026-11-20T10:27:35.000Z",
+        "display_text_range": [
+          17,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:27:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123724932236595253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1850587533924876288",
+              "start": 0,
+              "username": "NewYear_NewYear"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123724932236595253",
+        "in_reply_to_user_id": "1850587533924876288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123724202956255393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NewYear_NewYear 我靠...好美..艺术品，小荒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-27T17:17:25.000Z",
+        "description": "永远幸福\n//匿名提问  ：https://t.co/rquZe4g4c0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/newyear53907",
+                "end": 37,
+                "expanded_url": "https://ngl.link/newyear53907",
+                "start": 14,
+                "url": "https://t.co/rquZe4g4c0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "littlehuang.icu",
+                "end": 23,
+                "expanded_url": "http://littlehuang.icu/",
+                "start": 0,
+                "url": "https://t.co/dyHb3S5fte"
+              }
+            ]
+          }
+        },
+        "id": "1850587533924876288",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2123725647088664905",
+        "name": "小荒荒荒荒",
+        "pinned_tweet_id": "2069430446350618765",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1850587533924876288/1732007350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1920523219120926720/ymJ-UJY9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 494,
+          "like_count": 18645,
+          "listed_count": 1,
+          "media_count": 1219,
+          "tweet_count": 7931
+        },
+        "url": "https://t.co/dyHb3S5fte",
+        "username": "NewYear_NewYear",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T00:25:59.000Z",
+        "description": "无性别 生理男 泛性恋 三观不正 语言能力低下 \n低精力 渴望被爱 时而发疯时而高冷 面瘫\n情感表达障碍\n如果可以,我想重来一次人生\n我无时无刻不在记忆的痛苦中\n我是烂人只做让自己开心的事\n 回关就是喜欢你\n最好的朋友,我想一辈子默默守护的人:@Yygl7439\n我的姐姐大人:@moontidebemoth",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 131,
+                "start": 122,
+                "username": "Yygl7439"
+              },
+              {
+                "end": 154,
+                "start": 139,
+                "username": "moontidebemoth"
+              }
+            ]
+          }
+        },
+        "id": "2061242157453983744",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2123724932236595253",
+        "name": "✞ Nocturne Eagle ✞",
+        "pinned_tweet_id": "2123379294751912115",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061242157453983744/1795146158",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101331750756687873/HdemV5MW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 77,
+          "like_count": 1347,
+          "listed_count": 0,
+          "media_count": 288,
+          "tweet_count": 1417
+        },
+        "url": "",
+        "username": "YingZaisamadesu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

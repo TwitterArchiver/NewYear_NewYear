@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1850587533924876288",
+    "conversation_id": "2123724202956255393",
+    "created_at": "2026-11-20T14:39:47.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T15:39:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123788402248278125"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1844296703282925568",
+          "start": 0,
+          "username": "xupaopaogm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123788402248278125",
+    "in_reply_to_user_id": "1844296703282925568",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123775851477266557",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xupaopaogm 🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1850587533924876288",
+        "conversation_id": "2123724202956255393",
+        "created_at": "2026-11-20T14:39:47.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T15:39:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123788402248278125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1844296703282925568",
+              "start": 0,
+              "username": "xupaopaogm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123788402248278125",
+        "in_reply_to_user_id": "1844296703282925568",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123775851477266557",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xupaopaogm 🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1844296703282925568",
+        "conversation_id": "2123724202956255393",
+        "created_at": "2026-11-20T13:49:55.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:49:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123775851477266557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1850587533924876288",
+              "start": 0,
+              "username": "NewYear_NewYear"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123775851477266557",
+        "in_reply_to_user_id": "1850587533924876288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123724202956255393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NewYear_NewYear 发际线高也不耽误今天这个妆好看。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-27T17:17:25.000Z",
+        "description": "永远幸福\n//匿名提问  ：https://t.co/rquZe4g4c0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/newyear53907",
+                "end": 37,
+                "expanded_url": "https://ngl.link/newyear53907",
+                "start": 14,
+                "url": "https://t.co/rquZe4g4c0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "littlehuang.icu",
+                "end": 23,
+                "expanded_url": "http://littlehuang.icu/",
+                "start": 0,
+                "url": "https://t.co/dyHb3S5fte"
+              }
+            ]
+          }
+        },
+        "id": "1850587533924876288",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2123788402248278125",
+        "name": "小荒荒荒荒",
+        "pinned_tweet_id": "2069430446350618765",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1850587533924876288/1732007350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1920523219120926720/ymJ-UJY9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 496,
+          "following_count": 494,
+          "like_count": 18663,
+          "listed_count": 1,
+          "media_count": 1220,
+          "tweet_count": 7940
+        },
+        "url": "https://t.co/dyHb3S5fte",
+        "username": "NewYear_NewYear",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1925123366492745729/NGDodCQg_bigger.jpg",
+          "description": "BiyaPay 中文",
+          "url": "https://twitter.com/BIYAPAYOFFICIAL",
+          "user_id": [
+            "1404674977866018816"
+          ]
+        },
+        "created_at": "2024-10-10T08:39:40.000Z",
+        "description": "图源网络｜不讨论政治｜喜欢就点关注\nGPT数字服务中心：https://t.co/eHrOoh6NWm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "paocn.com",
+                "end": 51,
+                "expanded_url": "http://paocn.com",
+                "start": 28,
+                "url": "https://t.co/eHrOoh6NWm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/jiso?start=a_8…",
+                "end": 23,
+                "expanded_url": "https://t.me/jiso?start=a_8496675794",
+                "start": 0,
+                "url": "https://t.co/dTy2lkgQU7"
+              }
+            ]
+          }
+        },
+        "id": "1844296703282925568",
+        "is_identity_verified": false,
+        "location": "TG 搜索机器人👉",
+        "most_recent_tweet_id": "2123788308665061391",
+        "name": "徐跑跑",
+        "pinned_tweet_id": "2116863413649649742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844296703282925568/1788329744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087195072202981376/a5vvH7bW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94690,
+          "following_count": 8166,
+          "like_count": 53700,
+          "listed_count": 167,
+          "media_count": 2660,
+          "tweet_count": 53728
+        },
+        "url": "https://t.co/dTy2lkgQU7",
+        "username": "xupaopaogm",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
